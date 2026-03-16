@@ -3,7 +3,7 @@ import { useEffect } from 'react';
 export default function SEO({ title, description, keywords, schemaType = "Website" }) {
   useEffect(() => {
     // Update Title
-    const baseTitle = "MyPrinterMan";
+    const baseTitle = "MaxPrinter";
     const fullTitle = title ? `${title} | ${baseTitle}` : baseTitle;
     document.title = fullTitle;
 
@@ -44,9 +44,9 @@ export default function SEO({ title, description, keywords, schemaType = "Websit
     const schemaData = {
       "@context": "https://schema.org",
       "@type": schemaType === "Product" ? "Product" : "Organization",
-      "name": "MyPrinterMan",
+      "name": "MaxPrinter",
       "url": "https://maxprinter.shop",
-      "logo": "https://maxprinter.shop/logo/MYPRINTERMAN.png",
+      "logo": "https://maxprinter.shop/logo/MYPRINTERMANNN.png",
       "description": finalDesc,
       "address": {
         "@type": "PostalAddress",
